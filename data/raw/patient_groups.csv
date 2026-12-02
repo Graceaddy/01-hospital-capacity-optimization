@@ -1,0 +1,4 @@
+Patient_Group,Length_of_Stay,Max_Waiting_Days,Nursing_Hours
+Critical,3,0,8
+Acute_Medical,4,1,4
+Elective_Surgical,3,3,5

@@ -1,0 +1,12 @@
+Validation_Check,Passed
+Demand_Balance,True
+Bed_Capacity,True
+Nursing_Capacity,True
+Transfer_Capacity,True
+Integer_Domains,True
+Non_Negativity,True
+Bed_Compatibility,True
+Admission_Window,True
+Expansion_Budget,True
+Objective_Reconciliation,True
+Stage1_Objective_Preservation,True

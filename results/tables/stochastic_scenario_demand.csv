@@ -1,0 +1,4 @@
+Scenario,Critical,Acute_Medical,Elective_Surgical,Total_Demand,Probability
+Low,19,79,43,141,0.25
+Normal,26,99,54,179,0.5
+High,33,119,65,217,0.25

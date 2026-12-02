@@ -1,0 +1,4 @@
+Scenario,Probability,Demand,Admitted,Transferred,Unmet,Admission_Rate,Total_Waiting_Days,Average_Wait_Days,Operational_Penalty
+Low,0.25,141,141.0,0.0,0.0,1.0,0.0,0.0,0.0
+Normal,0.5,179,179.0,0.0,0.0,1.0,93.0,0.5195530726256983,10850.0
+High,0.25,217,198.0,19.0,0.0,0.9124423963133641,145.0,0.7323232323232324,93825.0

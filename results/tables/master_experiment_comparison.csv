@@ -1,0 +1,5 @@
+Experiment,Demand,Admitted,Transfers,Unmet,Admission_Rate,Waiting_Days,Expansion_Expenditure_EUR,Operational_Penalty,Planning_Condition
+Deterministic baseline,179.0,175.0,4.0,0.0,0.9776536312849162,72.0,0.0,26525.0,Normal demand; no capacity expansion
+Deterministic capacity expansion,179.0,179.0,0.0,0.0,1.0,93.0,9750.0,10850.0,Normal demand; optimized capacity expansion
+"Stochastic expected performance (€10,000 budget)",179.0,174.25,4.75,0.0,0.973463687150838,82.75,9750.0,28881.25,"Probability-weighted low, normal and high demand under the €10,000 budget"
+High-demand resilience,217.0,217.0,0.0,0.0,1.0,156.0,60060.0,,High-demand stress test; zero transfers and unmet demand

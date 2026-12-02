@@ -1,0 +1,4 @@
+Patient_Group,Demand,Admitted,Transferred,Unmet,Waiting_Days,Average_Wait_Days
+Critical,33,33.0,0.0,0.0,0.0,0.0
+Acute_Medical,119,119.0,0.0,0.0,62.0,0.5210084033613446
+Elective_Surgical,65,65.0,0.0,0.0,111.00000000000003,1.707692307692308

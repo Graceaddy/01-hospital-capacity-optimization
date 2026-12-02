@@ -1,0 +1,7 @@
+Patient_Group,Bed_Type,Compatible
+Critical,ICU,1
+Critical,Medical,0
+Acute_Medical,ICU,1
+Acute_Medical,Medical,1
+Elective_Surgical,Surgical,1
+Elective_Surgical,Medical,1
