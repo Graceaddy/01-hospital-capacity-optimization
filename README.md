@@ -291,23 +291,6 @@ The models are solved with HiGHS using a configured relative MIP gap of 0.1%. So
 - HiGHS
 - Matplotlib
 
-## How to run
-
-1. Clone or download the repository.
-2. Install Python and the required packages.
-3. Open the project in Jupyter Notebook or JupyterLab.
-4. Run notebooks in numerical order, beginning with data setup.
-5. The notebooks expect the project under the user's `Documents/optimization-portfolio` directory. If stored elsewhere, update `PROJECT_DIR`.
-6. Run Notebook 05 after the stochastic optimization notebook.
-7. Run Notebook 06 after the preceding notebooks have generated the result tables.
-
-A typical package installation command is:
-
-```bash
-pip install pandas numpy matplotlib pyomo highspy jupyter
-```
-
-The exact environment and solver installation may vary by operating system.
 
 ## Limitations
 
